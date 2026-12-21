@@ -37,7 +37,9 @@ if (isMain) {
   const child = spawn(
       process.execPath,
       [cliEntry(), ...cliArgs(process.argv.slice(2))],
-      {stdio: 'inherit'},
+      // SPYNE_CLI_VIA: spyne-cli names its entry point to the generator when an
+      // app is made from a description (see spyne-cli's README).
+      {stdio: 'inherit', env: {...process.env, SPYNE_CLI_VIA: 'create-spyne'}},
   );
   child.on('error', (err) => {
     console.error(err.message);
