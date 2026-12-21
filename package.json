@@ -1,6 +1,6 @@
 {
   "name": "create-spyne",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Creates a SpyneJS frontend application: npm create spyne runs spyne-cli create-app.",
   "type": "module",
   "bin": {
