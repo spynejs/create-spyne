@@ -18,7 +18,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "spyne-cli": "^0.12.1"
+    "spyne-cli": "^0.14.0"
   },
   "repository": {
     "type": "git",
